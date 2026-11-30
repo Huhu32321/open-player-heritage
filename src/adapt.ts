@@ -7,7 +7,8 @@
  *   Systematic       moved past unread clues by more than 10 m -> "you passed N clues"
  *   Story Follower   60 s since the last clue without the next one -> repeat the thread hint
  *   Question-Driven  45 s since the last question -> suggest a question about the nearest clue
- * At most one hint per 60 s, none in the first 60 s.
+ * At most one hint per 60 s; none in the first 2 minutes or while the top style has under 50 %
+ * confidence (the live model is unreliable early on; see tools/live-trace.ts).
  */
 import { derive } from "./features.ts";
 import type { Session } from "./session.ts";
@@ -52,7 +53,7 @@ export class Adapter {
     this.styleId = p.top.style.id;
     this.styleName = p.top.style.name;
     this.confidence = p.top.confidence;
-    if (now - this.lastHint < 60) return null;
+    if (now - this.lastHint < 60 || now < 120 || p.top.confidence < 0.5) return null;
 
     const found = new Set(d.found.map((f) => f.clue));
     const unread = CLUES.filter((c) => !found.has(c.id));

@@ -119,6 +119,14 @@ export function renderOPM(root: HTMLElement, s: Session, o: OpmOptions) {
 
 function renderModel(card: HTMLElement, d: Derived, p: Prediction, o: OpmOptions) {
   const top = p.top;
+  if (d.features.duration_s < 60) {
+    card.append(
+      h("h3", {}, "How the model reads your visit"),
+      h("div", { class: "opm-style" }, "Not enough play yet"),
+      h("p", {}, `The model needs at least a minute of play to say anything; this session lasted ${Math.round(d.features.duration_s)} seconds. Your path and timeline are still shown.`),
+    );
+    return;
+  }
   card.append(
     h("h3", {}, "How the model reads your visit"),
     h("div", { class: "opm-style" }, top.style.name),

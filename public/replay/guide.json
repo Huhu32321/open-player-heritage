@@ -1,0 +1,26 @@
+{
+ "Where should I go next?": {
+  "answer": "",
+  "tag": "factual"
+ },
+ "Why are so many shelves empty?": {
+  "answer": "The library is in the middle of a big redevelopment, so most of the books have been moved to storage for conservation. That's why so many shelves stand nearly empty right now.",
+  "tag": "explanatory"
+ },
+ "Who designed the library?": {
+  "answer": "Thomas Burgh designed it — the Old Library was built between 1712 and 1732. There's a plaque about that right near you at the entrance, if you fancy a look.",
+  "tag": "factual"
+ },
+ "Why was the roof raised in 1860?": {
+  "answer": "They needed more room for books — the collection kept growing because the library had the right to a copy of every book published in Britain and Ireland. So up went the barrel-vaulted ceiling and the upper gallery.",
+  "tag": "explanatory"
+ },
+ "Why is the harp a national symbol?": {
+  "answer": "It's the Brian Boru harp — a 15th-century harp of oak and willow with brass strings, and it's been a symbol of Ireland for centuries. You'll even find it on Irish coins.",
+  "tag": "explanatory"
+ },
+ "This place is beautiful!": {
+  "answer": "It really is, isn't it? You're standing in the Long Room — about 65 metres of oak bookcases and marble busts. Have a wander and see what catches your eye.",
+  "tag": "chitchat"
+ }
+}

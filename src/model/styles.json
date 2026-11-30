@@ -8,7 +8,7 @@
       "rules": [
         { "feature": "coverage_3min", "op": ">", "value": 0.3, "band": 0.08, "weight": 2, "says": "within the first 3 minutes you had walked over {coverage_3min} of the floor" },
         { "feature": "spatial_order", "op": ">", "value": 0.7, "band": 0.15, "weight": 2, "says": "you found the clues in the order they stand along the hall (order score {spatial_order} out of 1)" },
-        { "feature": "reversals", "op": "<", "value": 2.5, "band": 1, "weight": 1, "says": "you turned back along the hall only {reversals} times" }
+        { "feature": "reversals", "op": "<", "value": 2.5, "band": 1, "weight": 1, "says": "you rarely turned back along the hall ({reversals} times)" }
       ]
     },
     {
@@ -28,7 +28,7 @@
         { "feature": "reversals", "op": ">", "value": 6, "band": 3, "weight": 2, "says": "you turned back along the hall {reversals} times" },
         { "feature": "returns", "op": ">", "value": 40, "band": 15, "weight": 1, "says": "you came back {returns} times to spots you had left at least a minute before" },
         { "feature": "spatial_order", "op": "<", "value": 0.4, "band": 0.15, "weight": 1, "says": "the order of your finds did not follow the hall (order score {spatial_order} out of 1)" },
-        { "feature": "story_order", "op": "<", "value": 0.3, "band": 0.1, "weight": 1, "says": "only {story_order} of your moves between clues followed the story thread" }
+        { "feature": "story_order", "op": "<", "value": 0.3, "band": 0.1, "weight": 1, "says": "few of your moves between clues followed the story thread ({story_order})" }
       ]
     },
     {

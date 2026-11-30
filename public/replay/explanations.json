@@ -1,0 +1,26 @@
+{
+ "scripted-scanner": {
+  "text": "You come across as a Systematic Scanner, someone who covers the space in order, front to back (confidence 85%). The main evidence: within the first 3 minutes you had walked over 58% of the floor, you found the clues in the order they stand along the hall (order score 0.96 out of 1), and you rarely turned back along the hall (0 times).",
+  "source": "llm",
+  "attempts": 1,
+  "rejected": []
+ },
+ "scripted-story": {
+  "text": "You come across as a Story Follower, someone who follows the thread from one clue to the next and reads closely, with a confidence of 56%. The main evidence: 100% of your moves from one clue to the next followed the story thread, and you kept each text open for 26 seconds on average. There's also some Question-Driven in it (30%): 67% of your questions asked why or how.",
+  "source": "llm",
+  "attempts": 1,
+  "rejected": []
+ },
+ "scripted-wanderer": {
+  "text": "You come across as a Wanderer, someone who drifts, doubles back and returns to places, and the model reads your visit that way with confidence 87%. The main evidence is that you turned back along the hall 25 times and came back 70 times to spots you had left at least a minute before. Also, few of your moves between clues followed the story thread (0%).",
+  "source": "llm",
+  "attempts": 1,
+  "rejected": []
+ },
+ "scripted-question": {
+  "text": "Your visit comes across as Question-Driven, since you explored by asking the guide questions (confidence 54%). The main evidence: you asked the guide 16 questions, 2.7 per minute, and 88% of your questions asked why or how. There is also some Systematic Scanner in it (33%): you found the clues in the order they stand along the hall (order score 1.00 out of 1).",
+  "source": "llm",
+  "attempts": 1,
+  "rejected": []
+ }
+}
