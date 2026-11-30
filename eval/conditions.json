@@ -1,0 +1,4 @@
+[
+  { "name": "free", "explain": "free", "provider": "deepseek", "model": "deepseek-chat" },
+  { "name": "constrained", "explain": "constrained", "provider": "deepseek", "model": "deepseek-chat" }
+]

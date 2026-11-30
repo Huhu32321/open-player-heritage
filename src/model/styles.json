@@ -1,0 +1,44 @@
+{
+  "_note": "Heuristic exploration styles defined for this prototype, not a validated taxonomy. Each rule is a readable threshold; 'band' softens it (a value within ±band of the threshold counts partly). A style's score is the weighted share of its rules that hold; confidence is that score divided by the sum over styles.",
+  "styles": [
+    {
+      "id": "scanner",
+      "name": "Systematic Scanner",
+      "blurb": "covers the space in order, front to back",
+      "rules": [
+        { "feature": "coverage_3min", "op": ">", "value": 0.3, "band": 0.08, "weight": 2, "says": "within the first 3 minutes you had walked over {coverage_3min} of the floor" },
+        { "feature": "spatial_order", "op": ">", "value": 0.7, "band": 0.15, "weight": 2, "says": "you found the clues in the order they stand along the hall (order score {spatial_order} out of 1)" },
+        { "feature": "reversals", "op": "<", "value": 2.5, "band": 1, "weight": 1, "says": "you turned back along the hall only {reversals} times" }
+      ]
+    },
+    {
+      "id": "story",
+      "name": "Story Follower",
+      "blurb": "follows the thread from one clue to the next and reads closely",
+      "rules": [
+        { "feature": "story_order", "op": ">", "value": 0.5, "band": 0.15, "weight": 3, "says": "{story_order} of your moves from one clue to the next followed the story thread" },
+        { "feature": "read_mean_s", "op": ">", "value": 15, "band": 5, "weight": 1, "says": "you kept each text open for {read_mean_s} on average" }
+      ]
+    },
+    {
+      "id": "wanderer",
+      "name": "Wanderer",
+      "blurb": "drifts, doubles back and returns to places",
+      "rules": [
+        { "feature": "reversals", "op": ">", "value": 6, "band": 3, "weight": 2, "says": "you turned back along the hall {reversals} times" },
+        { "feature": "returns", "op": ">", "value": 40, "band": 15, "weight": 1, "says": "you came back {returns} times to spots you had left at least a minute before" },
+        { "feature": "spatial_order", "op": "<", "value": 0.4, "band": 0.15, "weight": 1, "says": "the order of your finds did not follow the hall (order score {spatial_order} out of 1)" },
+        { "feature": "story_order", "op": "<", "value": 0.3, "band": 0.1, "weight": 1, "says": "only {story_order} of your moves between clues followed the story thread" }
+      ]
+    },
+    {
+      "id": "question",
+      "name": "Question-Driven",
+      "blurb": "explores by asking the guide",
+      "rules": [
+        { "feature": "questions_per_min", "op": ">", "value": 1, "band": 0.4, "weight": 2, "says": "you asked the guide {questions} questions, {questions_per_min} per minute" },
+        { "feature": "explain_share", "op": ">", "value": 0.4, "band": 0.15, "weight": 1, "says": "{explain_share} of your questions asked why or how" }
+      ]
+    }
+  ]
+}

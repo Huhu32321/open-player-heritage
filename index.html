@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="google" content="notranslate" />
+    <title>Open Player Model</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Cpath d=%27M8 1l3 7-3 7-3-7z%27 fill=%27%23ff9f1c%27/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <!-- intro -->
+    <section id="intro" class="intro">
+      <div class="intro-card uk-card">
+        <h1>The Long Room</h1>
+        <p class="lead">Explore a simplified model of a historic library for up to 10 minutes. Find the clues, read what interests you, ask the guide anything. When you finish, you see the model the game built of <em>how</em> you explored, and you can tell it where it is wrong.</p>
+        <ul class="howto">
+          <li><b>Move</b> W A S D or arrow keys, or click the floor to walk there</li>
+          <li><b>Look</b> drag with the mouse (or finger)</li>
+          <li><b>Read</b> click a glowing marker when you are close</li>
+          <li><b>Ask</b> type to the guide on the right</li>
+        </ul>
+        <div class="row">
+          <button id="start" class="uk-btn" type="button">Start exploring</button>
+          <button id="watch" class="uk-btn secondary" type="button">Watch a scripted player</button>
+          <button id="examples" class="uk-btn secondary" type="button">See example models</button>
+        </div>
+        <p class="uk-muted small">Your path and questions are logged in this tab only, under a random id, so you can see and download them at the end. Nothing is uploaded from the online version.</p>
+      </div>
+    </section>
+
+    <!-- game -->
+    <main id="game" class="game" hidden>
+      <section class="stage">
+        <div id="view" class="view"></div>
+        <div class="hud">
+          <span id="clueCount" class="pill">0 / 10 clues</span>
+          <span id="timer" class="pill mono">0:00 / 10:00</span>
+          <span id="live" class="pill live" hidden></span>
+          <label class="pill toggle debug"><input id="showLive" type="checkbox" /> live model</label>
+          <button id="finish" class="uk-btn small" type="button">Finish</button>
+        </div>
+        <div id="toast" class="toast" hidden></div>
+        <article id="cluePanel" class="clue uk-card" hidden>
+          <div class="clue-kicker">Clue <span id="clueNo"></span></div>
+          <h2 id="clueTitle"></h2>
+          <p id="clueText"></p>
+          <p class="thread"><span>Thread</span> <span id="clueNext"></span></p>
+          <button id="clueClose" class="uk-btn secondary small" type="button">Close (Esc)</button>
+        </article>
+        <div class="crosshair"></div>
+      </section>
+      <aside class="side">
+        <header class="side-head">
+          <strong>Guide</strong>
+          <button id="sideToggle" class="link small" type="button">hide</button>
+        </header>
+        <div id="thread" class="thread-wrap"></div>
+        <div id="chips" class="chips"></div>
+        <form id="askForm" class="askbar">
+          <input id="q" class="uk-input" placeholder="Ask the guide…" autocomplete="off" />
+          <button class="uk-btn" type="submit">Ask</button>
+        </form>
+      </aside>
+    </main>
+
+    <!-- open player model -->
+    <section id="opmPage" class="opm-page" hidden>
+      <header class="opm-head">
+        <div>
+          <h1>Your player model</h1>
+          <p class="uk-muted">What the game inferred from your movement, reading and questions. Every number comes from your log.</p>
+        </div>
+        <div class="row">
+          <select id="sessionPick" class="uk-input"></select>
+          <button id="download" class="uk-btn secondary" type="button">Download log (.jsonl)</button>
+          <button id="again" class="uk-btn" type="button">Play again</button>
+        </div>
+      </header>
+      <div id="opm"></div>
+    </section>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

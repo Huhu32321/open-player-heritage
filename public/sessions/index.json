@@ -1,0 +1,18 @@
+[
+ {
+  "file": "sessions/scripted-scanner.jsonl",
+  "label": "Scripted example: Systematic Scanner policy (not a person)"
+ },
+ {
+  "file": "sessions/scripted-story.jsonl",
+  "label": "Scripted example: Story Follower policy (not a person)"
+ },
+ {
+  "file": "sessions/scripted-wanderer.jsonl",
+  "label": "Scripted example: Wanderer policy (not a person)"
+ },
+ {
+  "file": "sessions/scripted-question.jsonl",
+  "label": "Scripted example: Question-Driven policy (not a person)"
+ }
+]

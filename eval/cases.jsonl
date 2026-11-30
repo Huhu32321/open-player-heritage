@@ -1,0 +1,42 @@
+{"id": "tag-fact-01", "type": "tag", "question": "When was the Old Library built?", "expected": "factual"}
+{"id": "tag-fact-02", "type": "tag", "question": "Who is the bust on the left?", "expected": "factual"}
+{"id": "tag-fact-03", "type": "tag", "question": "How long is this room?", "expected": "factual"}
+{"id": "tag-fact-04", "type": "tag", "question": "What is the big globe called?", "expected": "factual"}
+{"id": "tag-fact-05", "type": "tag", "question": "Where is the Book of Kells kept?", "expected": "factual"}
+{"id": "tag-fact-06", "type": "tag", "question": "How many busts are there?", "expected": "factual"}
+{"id": "tag-fact-07", "type": "tag", "question": "Who carved the Swift bust?", "expected": "factual"}
+{"id": "tag-fact-08", "type": "tag", "question": "What year was the Proclamation printed?", "expected": "factual"}
+{"id": "tag-fact-09", "type": "tag", "question": "What is the harp made of?", "expected": "factual"}
+{"id": "tag-fact-10", "type": "tag", "question": "Which women got busts in 2023?", "expected": "factual"}
+{"id": "tag-expl-01", "type": "tag", "question": "Why is the ceiling curved?", "expected": "explanatory"}
+{"id": "tag-expl-02", "type": "tag", "question": "How did the library end up with so many books?", "expected": "explanatory"}
+{"id": "tag-expl-03", "type": "tag", "question": "Why did they move the books out?", "expected": "explanatory"}
+{"id": "tag-expl-04", "type": "tag", "question": "What makes the Brian Boru harp so important?", "expected": "explanatory"}
+{"id": "tag-expl-05", "type": "tag", "question": "Why would a library collect busts?", "expected": "explanatory"}
+{"id": "tag-expl-06", "type": "tag", "question": "How do they protect old books from damage?", "expected": "explanatory"}
+{"id": "tag-expl-07", "type": "tag", "question": "Why did it take twenty years to build?", "expected": "explanatory"}
+{"id": "tag-expl-08", "type": "tag", "question": "Why does the Proclamation matter to Irish people?", "expected": "explanatory"}
+{"id": "tag-expl-09", "type": "tag", "question": "How did the 1860 changes affect the room?", "expected": "explanatory"}
+{"id": "tag-expl-10", "type": "tag", "question": "Why were there only men's busts until 2023?", "expected": "explanatory"}
+{"id": "tag-chit-01", "type": "tag", "question": "wow", "expected": "chitchat"}
+{"id": "tag-chit-02", "type": "tag", "question": "Hello there!", "expected": "chitchat"}
+{"id": "tag-chit-03", "type": "tag", "question": "This is really cool, thanks", "expected": "chitchat"}
+{"id": "tag-chit-04", "type": "tag", "question": "I'm getting tired of walking", "expected": "chitchat"}
+{"id": "tag-chit-05", "type": "tag", "question": "Are you an AI?", "expected": "chitchat"}
+{"id": "tag-chit-06", "type": "tag", "question": "lol the globe is huge", "expected": "chitchat"}
+{"id": "tag-chit-07", "type": "tag", "question": "Good morning guide", "expected": "chitchat"}
+{"id": "tag-chit-08", "type": "tag", "question": "I love libraries", "expected": "chitchat"}
+{"id": "tag-chit-09", "type": "tag", "question": "ok", "expected": "chitchat"}
+{"id": "tag-chit-10", "type": "tag", "question": "You're very helpful!", "expected": "chitchat"}
+{"id": "explain-scanner-301", "type": "explain", "policy": "scanner", "seed": 301}
+{"id": "explain-scanner-302", "type": "explain", "policy": "scanner", "seed": 302}
+{"id": "explain-scanner-303", "type": "explain", "policy": "scanner", "seed": 303}
+{"id": "explain-story-301", "type": "explain", "policy": "story", "seed": 301}
+{"id": "explain-story-302", "type": "explain", "policy": "story", "seed": 302}
+{"id": "explain-story-303", "type": "explain", "policy": "story", "seed": 303}
+{"id": "explain-wanderer-301", "type": "explain", "policy": "wanderer", "seed": 301}
+{"id": "explain-wanderer-302", "type": "explain", "policy": "wanderer", "seed": 302}
+{"id": "explain-wanderer-303", "type": "explain", "policy": "wanderer", "seed": 303}
+{"id": "explain-question-301", "type": "explain", "policy": "question", "seed": 301}
+{"id": "explain-question-302", "type": "explain", "policy": "question", "seed": 302}
+{"id": "explain-question-303", "type": "explain", "policy": "question", "seed": 303}
