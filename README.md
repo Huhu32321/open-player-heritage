@@ -4,7 +4,7 @@ A short browser exploration game set in a simplified model of a historic library
 
 **[Play it online](https://huhu32321.github.io/open-player-heritage/)** (about 10 minutes; the guide answers its suggested questions from recordings online; no key needed. "Watch a scripted player" and "See example models" show the model view without playing.)
 
-<!-- GIF goes here (≤ 8 MB), recorded with ?demo=1 -->
+![A scripted player explores the Long Room at 8x, then its open player model](docs/demo.gif)
 
 ## Why
 
