@@ -8,7 +8,7 @@ A short browser exploration game set in a simplified model of a historic library
 
 ## Why
 
-Player models usually stay hidden inside the game. Open learner and open player models instead show the model to the person it describes, so they can reflect on their own process and contest it (Bull & Kay, 2016; Zhu & Seif El-Nasr, 2021). This prototype asks a narrow version of that question for cultural-heritage exploration: **can a model built only from movement, reading and question logs say something a visitor recognises about how they explored, and what does it take to explain it without inventing evidence?**
+Player models usually stay hidden inside the game (Yannakakis et al., 2013). Open learner and open player models instead show the model to the person it describes, so they can reflect on their own process and contest it (Bull & Kay, 2016; Zhu & Seif El-Nasr, 2021). This prototype asks a narrow version of that question for cultural-heritage exploration: **can a model built only from movement, reading and question logs say something a visitor recognises about how they explored, and what does it take to explain it without inventing evidence?**
 
 ## What the player sees afterwards
 
@@ -107,6 +107,7 @@ during play: the same model on the log so far picks the guide's hint policy (src
 ## Credits
 
 - Clue texts summarise public information about the Old Library and the Long Room at Trinity College Dublin. The 3D model is a simplified stand-in built from boxes, not a scan or a reproduction.
+- Yannakakis, G. N., Spronck, P., Loiacono, D., & André, E. (2013). Player Modeling. *Dagstuhl Follow-Ups*, 6.
 - Bull, S., & Kay, J. (2016). SMILI☺: A framework for interfaces to learning data in open learner models, learning analytics and related fields. *International Journal of Artificial Intelligence in Education*, 26(1).
 - Zhu, J., & Seif El-Nasr, M. (2021). *Open Player Modeling: Empowering Players through Data Transparency.* arXiv:2110.05810.
 - [three.js](https://threejs.org) (MIT).
