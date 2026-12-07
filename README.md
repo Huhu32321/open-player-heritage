@@ -55,6 +55,8 @@ Wandering needs evidence that only builds up over time (turn-backs, returns), wh
 
 After the eval run, the wording of two rule sentences was changed for grammar ("you turned back along the hall only 0 times" → "you rarely turned back along the hall (0 times)"); thresholds, numbers and prompts are unchanged.
 
+**The author's own sessions.** Four sessions played by the author, each in a deliberate style: Scanner, Story Follower and Question-Driven were all read as intended (the first three are in the online examples). The fourth exposed a blind spot: a session with five off-topic chit-chat questions and no clue read at all was also labelled Question-Driven, because the rule counts questions per minute and ignores their tag. The author clicked Agree without contesting it. Opening the model to the player is not enough on its own; players also need a reason to push back. (That session is not published: its questions were off-topic and partly not in English.)
+
 Limits: no data from real players yet beyond the author's own sessions; the scripted players were written by the author to show one style each; one model; question set written by the author; no user study.
 
 ## Run it

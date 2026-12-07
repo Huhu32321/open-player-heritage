@@ -1,5 +1,17 @@
 [
  {
+  "file": "sessions/play-1fc819.jsonl",
+  "label": "Author playtest 1 (deliberate Scanner)"
+ },
+ {
+  "file": "sessions/play-6caf08.jsonl",
+  "label": "Author playtest 2 (deliberate Story Follower)"
+ },
+ {
+  "file": "sessions/play-b2f674.jsonl",
+  "label": "Author playtest 3 (first try, many questions)"
+ },
+ {
   "file": "sessions/scripted-scanner.jsonl",
   "label": "Scripted example: Systematic Scanner policy (not a person)"
  },
