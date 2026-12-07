@@ -4,6 +4,8 @@ A short browser exploration game set in a simplified model of a historic library
 
 **[Play it online](https://huhu32321.github.io/open-player-heritage/)** (about 10 minutes; the guide answers its suggested questions from recordings online; no key needed. "Watch a scripted player" and "See example models" show the model view without playing.)
 
+**[Watch the 1.5-minute video](https://youtu.be/8AtHN4xNNss)** (narrated walkthrough of the demo and the main result).
+
 ![A scripted player explores the Long Room at 8x, then its open player model](docs/demo.gif)
 
 ## Why
@@ -113,3 +115,7 @@ during play: the same model on the log so far picks the guide's hint policy (src
 - Bull, S., & Kay, J. (2016). SMILI☺: A framework for interfaces to learning data in open learner models, learning analytics and related fields. *International Journal of Artificial Intelligence in Education*, 26(1).
 - Zhu, J., & Seif El-Nasr, M. (2021). *Open Player Modeling: Empowering Players through Data Transparency.* arXiv:2110.05810.
 - [three.js](https://threejs.org) (MIT).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
